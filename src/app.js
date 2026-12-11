@@ -37,9 +37,9 @@ const P=[
  {id:'10',img:'p10',cat:'Servicios',name:'Servicios de Catering & Eventos Masivos',desc:'Montaje de banquetes y freído profundo de alta estabilidad térmica para reuniones familiares y corporativas.',price:'Cotización',unit:'por evento',svc:1,slug:'catering-y-eventos',xl:['P20'],fam:'catering',vars:xv('P20')},
  {id:'11',img:'p11',cat:'Mayorista B2B',name:'Distribución y Logística B2B Directa',desc:'Abastecimiento puntual sin intermediarios para cadenas de restaurantes, comedores y panaderías.',price:'Cotización',unit:'B2B directa',svc:1,quote:1,slug:'distribucion-b2b',xl:[],fam:'servicio',vars:[]},
  /* productos del Excel sin tarjeta en el diseño anterior (foto pendiente) */
- {id:'12',extra:1,slug:'manteca-de-chancho-con-achiote',xl:['P04','P05'],fam:'manteca',vars:[...xv('P04'),...xv('P05')],name:'Manteca de Chancho con Achiote Artesanal'},
- {id:'13',extra:1,slug:'plato-de-hornado-artesanal',xl:['P10'],fam:'plato',vars:xv('P10')},
- {id:'14',extra:1,slug:'plato-de-costillas-bbq',xl:['P11'],fam:'plato',vars:xv('P11')},
+ {id:'12',img:'p12',extra:1,slug:'manteca-de-chancho-con-achiote',xl:['P04','P05'],fam:'manteca',vars:[...xv('P04'),...xv('P05')],name:'Manteca de Chancho con Achiote Artesanal'},
+ {id:'13',img:'p13',extra:1,slug:'plato-de-hornado-artesanal',xl:['P10'],fam:'plato',vars:xv('P10')},
+ {id:'14',img:'p14',extra:1,slug:'plato-de-costillas-bbq',xl:['P11'],fam:'plato',vars:xv('P11')},
  {id:'15',extra:1,slug:'panceta-de-cerdo-al-vacio',xl:['P17'],fam:'corte',vars:xv('P17')},
  {id:'16',extra:1,slug:'pulpa-de-cerdo-para-fritada',xl:['P18'],fam:'corte',vars:xv('P18')},
  {id:'17',extra:1,slug:'pack-panaderia-manteca-20-kg',xl:['P19'],fam:'manteca',vars:xv('P19')}
