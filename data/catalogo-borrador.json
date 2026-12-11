@@ -1,0 +1,514 @@
+{
+ "cats": [
+  {
+   "id": "CAT-01",
+   "nombre": "Mantecas y Mapahuira",
+   "slug": "mantecas-y-mapahuira",
+   "publico": "B2C y B2B (Panaderías / Restaurantes)",
+   "desc": "Manteca de chancho blanca, manteca con achiote y mapahuira artesanal obtenida por cocción lenta para panadería, repostería y cocina tradicional."
+  },
+  {
+   "id": "CAT-02",
+   "nombre": "Platos Típicos Preparados",
+   "slug": "platos-tipicos-preparados",
+   "publico": "B2C y Catering",
+   "desc": "Platos listos para servir de fritada tradicional, mote con chicharrón, hornado artesanal y costillas BBQ preparados con recetas de la casa."
+  },
+  {
+   "id": "CAT-03",
+   "nombre": "Chicharrones y Snacks",
+   "slug": "chicharrones-y-snacks",
+   "publico": "B2C y B2B (Restaurantes)",
+   "desc": "Chicharrón crocante artesanal y carnudo en presentaciones familiares y mayoristas para picadas, restaurantes y consumo directo."
+  },
+  {
+   "id": "CAT-04",
+   "nombre": "Cortes de Cerdo al Vacío",
+   "slug": "cortes-de-cerdo-al-vacio",
+   "publico": "B2C y B2B (Carnicerías / Chefs)",
+   "desc": "Cortes seleccionados de cerdo frescos y empacados al vacío para garantizar inocuidad, cadena de frío y mayor vida útil."
+  },
+  {
+   "id": "CAT-05",
+   "nombre": "Packs Mayoristas B2B",
+   "slug": "packs-mayoristas-b2b",
+   "publico": "B2B (Panaderías, Carnicerías, Catering)",
+   "desc": "Formatos institucionales y abastecimiento por volumen para panaderías, carnicerías, restaurantes y eventos de catering en Ambato, Pelileo y Riobamba."
+  }
+ ],
+ "prods": [
+  {
+   "id": "P01",
+   "nombre": "Manteca de Chancho Blanca Artesanal 500 g",
+   "cat": "Mantecas y Mapahuira",
+   "seg": "B2C",
+   "corta": "Manteca de chancho blanca 100% artesanal elaborada en Ambato. Textura cremosa y sabor limpio para hornear, freír y cocinar con tradición ecuatoriana.",
+   "larga": "Elaborada mediante cocción lenta y filtrado cuidadoso en nuestra planta de Ambato. Sin aditivos artificiales, ideal para hogares que buscan sabor tradicional y rendimiento en cocina.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Manteca de Chancho Blanca 500 g | El Legado",
+   "seoD": "Manteca de chancho blanca artesanal de 500 g elaborada en Ambato. Ideal para hornear y cocinar con sabor auténtico. Pídela en El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P02",
+   "nombre": "Manteca de Chancho Blanca Artesanal 1 kg",
+   "cat": "Mantecas y Mapahuira",
+   "seg": "B2C",
+   "corta": "Manteca de chancho blanca artesanal en presentación familiar de 1 kg. Alto rendimiento para cocina diaria, repostería casera y frituras tradicionales.",
+   "larga": "Presentación de 1 kilogramo en envase sellado de grado alimenticio. Mantiene frescura y pureza para familias que cocinan con grasa natural de cerdo.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Manteca de Chancho Blanca 1 kg | El Legado",
+   "seoD": "Compra manteca de chancho blanca artesanal de 1 kg en El Legado. Calidad fresca desde Ambato con entrega y retiro en Pelileo.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P03",
+   "nombre": "Manteca de Chancho Blanca Balde Panadero 5 kg",
+   "cat": "Mantecas y Mapahuira",
+   "seg": "B2B",
+   "corta": "Manteca de chancho blanca artesanal en balde de 5 kg para panaderías y pastelerías. Aporta suavidad, miga esponjosa y sabor tradicional a panes y masas.",
+   "larga": "Formato mayorista diseñado para panaderías artesanales y negocios gastronómicos. Estandarización de punto de fusión y pureza constante en cada lote.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Manteca de Chancho Blanca 5 kg Panadería | El Legado",
+   "seoD": "Abastecimiento mayorista de manteca de chancho blanca en balde de 5 kg para panaderías y pastelerías. Calidad constante de El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P04",
+   "nombre": "Manteca de Chancho con Achiote Artesanal 500 g",
+   "cat": "Mantecas y Mapahuira",
+   "seg": "B2C",
+   "corta": "Manteca de chancho infusionada con achiote natural en envase de 500 g. Aporta color dorado intenso y aroma tradicional a refritos, secos y platos típicos.",
+   "larga": "Combinación artesanal de manteca pura de cerdo y semilla de achiote seleccionada. Lista para usar en refritos ecuatorianos, arroces y adobos.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Manteca de Chancho con Achiote 500 g | El Legado",
+   "seoD": "Manteca de chancho con achiote natural de 500 g. Dale color dorado y sabor tradicional a tus refritos con El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P05",
+   "nombre": "Manteca de Chancho con Achiote 1 kg",
+   "cat": "Mantecas y Mapahuira",
+   "seg": "B2C / B2B",
+   "corta": "Manteca de chancho con achiote artesanal en presentación de 1 kg. Ideal para hogares y cocinas típicas que buscan color natural y sabor criollo auténtico.",
+   "larga": "Presentación rendidora de 1 kg elaborada en Ambato con achiote natural, sin colorantes sintéticos. Excelente desempeño en cocinas tradicionales.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Manteca con Achiote Artesanal 1 kg | El Legado",
+   "seoD": "Manteca de chancho artesanal con achiote natural en envase de 1 kg. Sabor criollo y color intenso para tu cocina con El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P06",
+   "nombre": "Mapahuira Tradicional Artesanal 500 g",
+   "cat": "Mantecas y Mapahuira",
+   "seg": "B2C",
+   "corta": "Mapahuira artesanal concentrada con trocitos dorados de cerdo y especias tradicionales. El secreto criollo para dar sabor intenso a papas, mote y sopas.",
+   "larga": "Subproducto noble de la cocción tradicional de la fritada y manteca en paila de bronce. Rica en sabor umami natural para acompañar platos andinos.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Mapahuira Tradicional Artesanal 500 g | El Legado",
+   "seoD": "Auténtica mapahuira artesanal de 500 g elaborada en paila en Ambato. El toque tradicional para tus platos típicos ecuatorianos.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P07",
+   "nombre": "Mapahuira Mayorista para Restaurantes 3 kg",
+   "cat": "Mantecas y Mapahuira",
+   "seg": "B2B",
+   "corta": "Mapahuira artesanal en presentación de 3 kg para restaurantes y huecas típicas. Estandariza el sabor tradicional de locros, llapingachos y refritos.",
+   "larga": "Formato institucional pensado para chefs y restaurantes de comida típica ecuatoriana que requieren sabor auténtico y ahorro de tiempo en preparación.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Mapahuira Mayorista 3 kg Restaurantes | El Legado",
+   "seoD": "Mapahuira artesanal en formato de 3 kg para restaurantes y comida típica. Sabor criollo concentrado directo desde nuestra planta en Ambato.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P08",
+   "nombre": "Plato de Fritada Tradicional Completa",
+   "cat": "Platos Típicos Preparados",
+   "seg": "B2C",
+   "corta": "Plato preparado de fritada tradicional con carne de cerdo dorada en su propio jugo, acompañado de mote, tostado crocante, maduro frito y curtido fresco.",
+   "larga": "Preparada bajo receta familiar con carne seleccionada de cerdo cocida lentamente hasta lograr ternura interior y dorado exterior. Disponible bajo pedido y en Pelileo.",
+   "precio": null,
+   "iva": 0.15,
+   "seoT": "Plato de Fritada Tradicional | El Legado",
+   "seoD": "Disfruta un plato completo de fritada tradicional artesanal con mote, tostado y maduro. Encuéntralo en Pelileo o pídelo en El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P09",
+   "nombre": "Plato de Mote con Chicharrón Artesanal",
+   "cat": "Platos Típicos Preparados",
+   "seg": "B2C",
+   "corta": "Plato preparado de mote cocido acompañado de generoso chicharrón crocante artesanal, mapahuira de la casa y ají criollo tradicional recién preparado.",
+   "larga": "Combinación clásica de la sierra ecuatoriana lista para disfrutar. Elaborado con maíz mote seleccionado y chicharrón fresco del día.",
+   "precio": null,
+   "iva": 0.15,
+   "seoT": "Plato de Mote con Chicharrón | El Legado",
+   "seoD": "Plato tradicional de mote con chicharrón crocante artesanal y mapahuira de El Legado. Sabor auténtico de Tungurahua listo para servir.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P10",
+   "nombre": "Plato de Hornado Artesanal Tradicional",
+   "cat": "Platos Típicos Preparados",
+   "seg": "B2C",
+   "corta": "Plato preparado de hornado artesanal de cerdo con cuero reventado crocante, acompañado de mote, llapingachos o papa, agrio tradicional y ensalada fresca.",
+   "larga": "Pierna de cerdo adobada con especias naturales y horneada lentamente para lograr carne jugosa y cuero crocante. Ideal para almuerzos familiares.",
+   "precio": null,
+   "iva": 0.15,
+   "seoT": "Plato de Hornado Artesanal | El Legado",
+   "seoD": "Plato de hornado artesanal de cerdo con cuero crocante, mote y agrio tradicional. Tradición gastronómica de El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P11",
+   "nombre": "Plato de Costillas BBQ Artesanales",
+   "cat": "Platos Típicos Preparados",
+   "seg": "B2C",
+   "corta": "Plato preparado de costillas de cerdo glaseadas con salsa BBQ artesanal de la casa, cocidas lentamente hasta quedar tiernas y acompañadas de guarnición.",
+   "larga": "Costillar seleccionado marinado con dry rub de especias y terminado con glaseado BBQ balanceado. Listo para disfrutar en casa o en eventos.",
+   "precio": null,
+   "iva": 0.15,
+   "seoT": "Plato de Costillas BBQ Artesanales | El Legado",
+   "seoD": "Costillas de cerdo BBQ artesanales tiernas y jugosas con glaseado de la casa. Pide tu plato preparado en El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P12",
+   "nombre": "Chicharrón Crocante Artesanal 250 g",
+   "cat": "Chicharrones y Snacks",
+   "seg": "B2C",
+   "corta": "Chicharrón de cerdo crocante artesanal en funda sellada de 250 g. Textura aireada y crujiente con el punto exacto de sal para picar o acompañar comidas.",
+   "larga": "Elaborado con tocino seleccionado y fritura controlada para garantizar crocancia duradera sin exceso de grasa superficial.",
+   "precio": null,
+   "iva": 0.15,
+   "seoT": "Chicharrón Crocante Artesanal 250 g | El Legado",
+   "seoD": "Chicharrón crocante artesanal de 250 g empacado fresco. El snack tradicional perfecto de El Legado para compartir en familia.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P13",
+   "nombre": "Chicharrón Carnudo Artesanal 500 g",
+   "cat": "Chicharrones y Snacks",
+   "seg": "B2C",
+   "corta": "Chicharrón carnudo artesanal de 500 g con equilibrio perfecto entre carne jugosa y corteza dorada. Ideal para compartir en reuniones familiares o picadas.",
+   "larga": "Corte seleccionado de panceta y carne de cerdo cocinado de forma tradicional en Ambato. Listo para calentar y servir.",
+   "precio": null,
+   "iva": 0.15,
+   "seoT": "Chicharrón Carnudo Artesanal 500 g | El Legado",
+   "seoD": "Chicharrón carnudo artesanal de 500 g con corteza dorada y carne jugosa. Calidad tradicional de El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P14",
+   "nombre": "Lomo Fino de Cerdo Empacado al Vacío 1 kg",
+   "cat": "Cortes de Cerdo al Vacío",
+   "seg": "B2C / B2B",
+   "corta": "Lomo fino de cerdo fresco seleccionado y empacado al vacío en presentación de 1 kg. Corte magro, tierno y libre de desperdicio para cocina gourmet y hogar.",
+   "larga": "Procesado bajo estrictas normas de higiene en Ambato. El empaque al vacío conserva la jugosidad natural y extiende la vida útil en refrigeración.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Lomo Fino de Cerdo al Vacío 1 kg | El Legado",
+   "seoD": "Lomo fino de cerdo fresco empacado al vacío de 1 kg. Corte magro y tierno de El Legado para hogares, chefs y restaurantes.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P15",
+   "nombre": "Costillar de Cerdo Carnudo al Vacío 1.5 kg",
+   "cat": "Cortes de Cerdo al Vacío",
+   "seg": "B2C / B2B",
+   "corta": "Costillar de cerdo carnudo fresco empacado al vacío de 1.5 kg. Corte ideal para preparar al horno, a la parrilla o en salsa BBQ con excelente marmoleo.",
+   "larga": "Costillas seleccionadas con buena proporción de carne y grasa intramuscular para asegurar suavidad y sabor en cocciones largas o parrilla.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Costillar de Cerdo al Vacío 1.5 kg | El Legado",
+   "seoD": "Costillar de cerdo carnudo empacado al vacío de 1.5 kg. Ideal para horno, parrilla y BBQ. Abastecimiento fresco de El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P16",
+   "nombre": "Chuleta de Cerdo Seleccionada al Vacío 1 kg",
+   "cat": "Cortes de Cerdo al Vacío",
+   "seg": "B2C / B2B",
+   "corta": "Chuletas de cerdo frescas cortadas con grosor uniforme y empacadas al vacío en paquete de 1 kg. Listas para sellar a la plancha, parrilla o sartén.",
+   "larga": "Porcionado uniforme pensado tanto para el consumo semanal del hogar como para el control de costos por porción en restaurantes y carnicerías.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Chuleta de Cerdo al Vacío 1 kg | El Legado",
+   "seoD": "Chuletas de cerdo frescas empacadas al vacío de 1 kg con grosor uniforme. Calidad garantizada desde Ambato por El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P17",
+   "nombre": "Panceta de Cerdo Fresca al Vacío 1 kg",
+   "cat": "Cortes de Cerdo al Vacío",
+   "seg": "B2C / B2B",
+   "corta": "Panceta de cerdo seleccionada con piel y capas equilibradas de carne y grasa, empacada al vacío de 1 kg. Ideal para chicharrón, caja china o panceta crocante.",
+   "larga": "Corte versátil muy demandado por chefs y amantes de la parrilla. Empacada al vacío para mantener frescura óptima.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Panceta de Cerdo al Vacío 1 kg | El Legado",
+   "seoD": "Panceta de cerdo fresca empacada al vacío de 1 kg. Corte seleccionado ideal para parrilla, caja china y chicharrón en El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P18",
+   "nombre": "Pulpa de Cerdo Troceada para Fritada al Vacío 2 kg",
+   "cat": "Cortes de Cerdo al Vacío",
+   "seg": "B2C / B2B",
+   "corta": "Carne de cerdo seleccionada y troceada lista para preparar fritada casera o comercial, empacada al vacío en formato de 2 kg. Ahorra tiempo de limpieza y corte.",
+   "larga": "Mezcla equilibrada de pulpa y tocino seleccionada por maestros carniceros de El Legado para obtener una fritada tradicional jugosa y dorada.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Carne Troceada para Fritada 2 kg | El Legado",
+   "seoD": "Pulpa de cerdo troceada y empacada al vacío de 2 kg lista para preparar fritada tradicional. Calidad y ahorro de tiempo con El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P19",
+   "nombre": "Pack Panadería Mayorista Manteca Blanca 20 kg",
+   "cat": "Packs Mayoristas B2B",
+   "seg": "B2B",
+   "corta": "Abastecimiento mayorista de 20 kg de manteca de chancho blanca artesanal para panaderías de alta rotación. Entrega programada desde nuestra planta en Ambato.",
+   "larga": "Solución B2B para panaderías industriales y artesanales que buscan mejorar la textura de sus productos con grasa natural de cerdo y precio preferencial por volumen.",
+   "precio": null,
+   "iva": 0,
+   "seoT": "Pack Mayorista Manteca Blanca 20 kg | El Legado",
+   "seoD": "Compra manteca de chancho blanca al por mayor en presentación de 20 kg para panaderías. Distribución directa de El Legado.",
+   "estado": "Activo"
+  },
+  {
+   "id": "P20",
+   "nombre": "Pack Catering Fritada o Hornado (15 Porciones)",
+   "cat": "Packs Mayoristas B2B",
+   "seg": "B2B / Eventos",
+   "corta": "Servicio mayorista de catering tradicional con 15 porciones completas de fritada o hornado artesanal, incluyendo guarniciones típicas y empaque térmico.",
+   "larga": "Diseñado para eventos corporativos, reuniones familiares y servicios de catering en Ambato, Pelileo y Riobamba. Coordinación previa de entrega.",
+   "precio": null,
+   "iva": 0.15,
+   "seoT": "Pack Catering Fritada u Hornado 15 Porciones | El Legado",
+   "seoD": "Pack catering de 15 porciones de fritada u hornado artesanal tradicional. Servicio para eventos en Ambato, Pelileo y Riobamba.",
+   "estado": "Activo"
+  }
+ ],
+ "vars": [
+  {
+   "id": "V01",
+   "pid": "P01",
+   "attr": "Presentación",
+   "valor": "Única (Tarrina 500 g)",
+   "sku": "LEG-MBL-500",
+   "stock": 25,
+   "precio": null
+  },
+  {
+   "id": "V02",
+   "pid": "P02",
+   "attr": "Presentación",
+   "valor": "Única (Tarrina 1 kg)",
+   "sku": "LEG-MBL-1000",
+   "stock": 20,
+   "precio": null
+  },
+  {
+   "id": "V03",
+   "pid": "P03",
+   "attr": "Presentación",
+   "valor": "Única (Balde 5 kg)",
+   "sku": "LEG-MBL-5000",
+   "stock": 12,
+   "precio": null
+  },
+  {
+   "id": "V04",
+   "pid": "P04",
+   "attr": "Presentación",
+   "valor": "Única (Tarrina 500 g)",
+   "sku": "LEG-MACH-500",
+   "stock": 20,
+   "precio": null
+  },
+  {
+   "id": "V05",
+   "pid": "P05",
+   "attr": "Presentación",
+   "valor": "Única (Tarrina 1 kg)",
+   "sku": "LEG-MACH-1000",
+   "stock": 15,
+   "precio": null
+  },
+  {
+   "id": "V06",
+   "pid": "P06",
+   "attr": "Presentación",
+   "valor": "Única (Envase 500 g)",
+   "sku": "LEG-MAP-500",
+   "stock": 18,
+   "precio": null
+  },
+  {
+   "id": "V07",
+   "pid": "P07",
+   "attr": "Presentación",
+   "valor": "Única (Balde 3 kg)",
+   "sku": "LEG-MAP-3000",
+   "stock": 10,
+   "precio": null
+  },
+  {
+   "id": "V08",
+   "pid": "P08",
+   "attr": "Porción",
+   "valor": "Única (Plato Completo)",
+   "sku": "LEG-PLT-FRIT",
+   "stock": 30,
+   "precio": null
+  },
+  {
+   "id": "V09",
+   "pid": "P09",
+   "attr": "Porción",
+   "valor": "Única (Plato Completo)",
+   "sku": "LEG-PLT-MOTE",
+   "stock": 30,
+   "precio": null
+  },
+  {
+   "id": "V10",
+   "pid": "P10",
+   "attr": "Porción",
+   "valor": "Única (Plato Completo)",
+   "sku": "LEG-PLT-HORN",
+   "stock": 25,
+   "precio": null
+  },
+  {
+   "id": "V11",
+   "pid": "P11",
+   "attr": "Porción",
+   "valor": "Única (Plato Completo)",
+   "sku": "LEG-PLT-BBQ",
+   "stock": 20,
+   "precio": null
+  },
+  {
+   "id": "V12",
+   "pid": "P12",
+   "attr": "Presentación",
+   "valor": "Única (Funda 250 g)",
+   "sku": "LEG-CHI-250",
+   "stock": 35,
+   "precio": null
+  },
+  {
+   "id": "V13",
+   "pid": "P13",
+   "attr": "Presentación",
+   "valor": "Única (Funda 500 g)",
+   "sku": "LEG-CHI-500",
+   "stock": 20,
+   "precio": null
+  },
+  {
+   "id": "V14",
+   "pid": "P14",
+   "attr": "Corte al Vacío",
+   "valor": "Única (Paquete 1 kg)",
+   "sku": "LEG-VAC-LOMO",
+   "stock": 15,
+   "precio": null
+  },
+  {
+   "id": "V15",
+   "pid": "P15",
+   "attr": "Corte al Vacío",
+   "valor": "Única (Paquete 1.5 kg)",
+   "sku": "LEG-VAC-COST",
+   "stock": 15,
+   "precio": null
+  },
+  {
+   "id": "V16",
+   "pid": "P16",
+   "attr": "Corte al Vacío",
+   "valor": "Única (Paquete 1 kg)",
+   "sku": "LEG-VAC-CHUL",
+   "stock": 18,
+   "precio": null
+  },
+  {
+   "id": "V17",
+   "pid": "P17",
+   "attr": "Corte al Vacío",
+   "valor": "Única (Paquete 1 kg)",
+   "sku": "LEG-VAC-PANC",
+   "stock": 14,
+   "precio": null
+  },
+  {
+   "id": "V18",
+   "pid": "P18",
+   "attr": "Corte al Vacío",
+   "valor": "Única (Paquete 2 kg)",
+   "sku": "LEG-VAC-FRIT",
+   "stock": 16,
+   "precio": null
+  },
+  {
+   "id": "V19",
+   "pid": "P19",
+   "attr": "Formato B2B",
+   "valor": "Única (Caja/Balde 20 kg)",
+   "sku": "LEG-B2B-M20",
+   "stock": 8,
+   "precio": null
+  },
+  {
+   "id": "V20-A",
+   "pid": "P20",
+   "attr": "Proteína Principal",
+   "valor": "Fritada Tradicional (15 pax)",
+   "sku": "LEG-CAT-FRI15",
+   "stock": 5,
+   "precio": null
+  },
+  {
+   "id": "V20-B",
+   "pid": "P20",
+   "attr": "Proteína Principal",
+   "valor": "Hornado Artesanal (15 pax)",
+   "sku": "LEG-CAT-HOR15",
+   "stock": 5,
+   "precio": null
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Dónde tienen punto de venta físico y en qué horarios atienden?",
+   "a": "Contamos con nuestro punto de venta físico en el Mercado República de Argentina en Pelileo, donde atendemos todos los martes y sábados de 7:00 a.m. a 7:00 p.m. Además, operamos nuestra planta de producción en Ambato."
+  },
+  {
+   "q": "¿Realizan ventas al por mayor para panaderías, carnicerías y restaurantes?",
+   "a": "Sí. Abastecemos directamente a panaderías, carnicerías, restaurantes, chefs y servicios de catering con presentaciones institucionales de manteca de chancho (5 kg y 20 kg), mapahuira (3 kg) y cortes de cerdo empacados al vacío."
+  },
+  {
+   "q": "¿Cómo se conservan la manteca de chancho y los cortes al vacío?",
+   "a": "Nuestros cortes de cerdo empacados al vacío deben mantenerse refrigerados entre 0 °C y 4 °C. La manteca de chancho artesanal se conserva en lugar fresco y seco o en refrigeración para prolongar su frescura sin perder su textura cremosa."
+  },
+  {
+   "q": "¿Cómo puedo pedir platos de fritada, mote con chicharrón o servicio de catering?",
+   "a": "Puedes adquirir nuestros platos preparados directamente los martes y sábados en Pelileo o coordinar pedidos familiares y packs de catering (desde 15 porciones) con anticipación para entregas en Ambato, Pelileo y Riobamba."
+  },
+  {
+   "q": "¿Sus productos se venden en supermercados?",
+   "a": "No. En El Legado trabajamos mediante venta directa B2C y abastecimiento B2B sin intermediarios de grandes cadenas, garantizando frescura recién elaborada y trato directo con cada cliente."
+  }
+ ]
+}

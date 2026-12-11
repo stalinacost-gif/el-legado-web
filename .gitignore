@@ -1,0 +1,13 @@
+# Secretos y configuración local: nunca al repositorio
+.env
+.env.*
+!.env.example
+
+# Sitio generado (lo construye python build.py o GitHub Actions)
+dist/
+
+# Sistema y editores
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

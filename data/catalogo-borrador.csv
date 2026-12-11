@@ -1,0 +1,22 @@
+﻿id,pid,attr,valor,sku,stock,precio,producto,categoria,segmento,iva,estado
+V01,P01,Presentación,Única (Tarrina 500 g),LEG-MBL-500,25,,Manteca de Chancho Blanca Artesanal 500 g,Mantecas y Mapahuira,B2C,0,Activo
+V02,P02,Presentación,Única (Tarrina 1 kg),LEG-MBL-1000,20,,Manteca de Chancho Blanca Artesanal 1 kg,Mantecas y Mapahuira,B2C,0,Activo
+V03,P03,Presentación,Única (Balde 5 kg),LEG-MBL-5000,12,,Manteca de Chancho Blanca Balde Panadero 5 kg,Mantecas y Mapahuira,B2B,0,Activo
+V04,P04,Presentación,Única (Tarrina 500 g),LEG-MACH-500,20,,Manteca de Chancho con Achiote Artesanal 500 g,Mantecas y Mapahuira,B2C,0,Activo
+V05,P05,Presentación,Única (Tarrina 1 kg),LEG-MACH-1000,15,,Manteca de Chancho con Achiote 1 kg,Mantecas y Mapahuira,B2C / B2B,0,Activo
+V06,P06,Presentación,Única (Envase 500 g),LEG-MAP-500,18,,Mapahuira Tradicional Artesanal 500 g,Mantecas y Mapahuira,B2C,0,Activo
+V07,P07,Presentación,Única (Balde 3 kg),LEG-MAP-3000,10,,Mapahuira Mayorista para Restaurantes 3 kg,Mantecas y Mapahuira,B2B,0,Activo
+V08,P08,Porción,Única (Plato Completo),LEG-PLT-FRIT,30,,Plato de Fritada Tradicional Completa,Platos Típicos Preparados,B2C,0.15,Activo
+V09,P09,Porción,Única (Plato Completo),LEG-PLT-MOTE,30,,Plato de Mote con Chicharrón Artesanal,Platos Típicos Preparados,B2C,0.15,Activo
+V10,P10,Porción,Única (Plato Completo),LEG-PLT-HORN,25,,Plato de Hornado Artesanal Tradicional,Platos Típicos Preparados,B2C,0.15,Activo
+V11,P11,Porción,Única (Plato Completo),LEG-PLT-BBQ,20,,Plato de Costillas BBQ Artesanales,Platos Típicos Preparados,B2C,0.15,Activo
+V12,P12,Presentación,Única (Funda 250 g),LEG-CHI-250,35,,Chicharrón Crocante Artesanal 250 g,Chicharrones y Snacks,B2C,0.15,Activo
+V13,P13,Presentación,Única (Funda 500 g),LEG-CHI-500,20,,Chicharrón Carnudo Artesanal 500 g,Chicharrones y Snacks,B2C,0.15,Activo
+V14,P14,Corte al Vacío,Única (Paquete 1 kg),LEG-VAC-LOMO,15,,Lomo Fino de Cerdo Empacado al Vacío 1 kg,Cortes de Cerdo al Vacío,B2C / B2B,0,Activo
+V15,P15,Corte al Vacío,Única (Paquete 1.5 kg),LEG-VAC-COST,15,,Costillar de Cerdo Carnudo al Vacío 1.5 kg,Cortes de Cerdo al Vacío,B2C / B2B,0,Activo
+V16,P16,Corte al Vacío,Única (Paquete 1 kg),LEG-VAC-CHUL,18,,Chuleta de Cerdo Seleccionada al Vacío 1 kg,Cortes de Cerdo al Vacío,B2C / B2B,0,Activo
+V17,P17,Corte al Vacío,Única (Paquete 1 kg),LEG-VAC-PANC,14,,Panceta de Cerdo Fresca al Vacío 1 kg,Cortes de Cerdo al Vacío,B2C / B2B,0,Activo
+V18,P18,Corte al Vacío,Única (Paquete 2 kg),LEG-VAC-FRIT,16,,Pulpa de Cerdo Troceada para Fritada al Vacío 2 kg,Cortes de Cerdo al Vacío,B2C / B2B,0,Activo
+V19,P19,Formato B2B,Única (Caja/Balde 20 kg),LEG-B2B-M20,8,,Pack Panadería Mayorista Manteca Blanca 20 kg,Packs Mayoristas B2B,B2B,0,Activo
+V20-A,P20,Proteína Principal,Fritada Tradicional (15 pax),LEG-CAT-FRI15,5,,Pack Catering Fritada o Hornado (15 Porciones),Packs Mayoristas B2B,B2B / Eventos,0.15,Activo
+V20-B,P20,Proteína Principal,Hornado Artesanal (15 pax),LEG-CAT-HOR15,5,,Pack Catering Fritada o Hornado (15 Porciones),Packs Mayoristas B2B,B2B / Eventos,0.15,Activo
