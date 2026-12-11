@@ -40,9 +40,9 @@ const P=[
  {id:'12',img:'p12',extra:1,slug:'manteca-de-chancho-con-achiote',xl:['P04','P05'],fam:'manteca',vars:[...xv('P04'),...xv('P05')],name:'Manteca de Chancho con Achiote Artesanal'},
  {id:'13',img:'p13',extra:1,slug:'plato-de-hornado-artesanal',xl:['P10'],fam:'plato',vars:xv('P10')},
  {id:'14',img:'p14',extra:1,slug:'plato-de-costillas-bbq',xl:['P11'],fam:'plato',vars:xv('P11')},
- {id:'15',extra:1,slug:'panceta-de-cerdo-al-vacio',xl:['P17'],fam:'corte',vars:xv('P17')},
- {id:'16',extra:1,slug:'pulpa-de-cerdo-para-fritada',xl:['P18'],fam:'corte',vars:xv('P18')},
- {id:'17',extra:1,slug:'pack-panaderia-manteca-20-kg',xl:['P19'],fam:'manteca',vars:xv('P19')}
+ {id:'15',img:'p15',extra:1,slug:'panceta-de-cerdo-al-vacio',xl:['P17'],fam:'corte',vars:xv('P17')},
+ {id:'16',img:'p16',extra:1,slug:'pulpa-de-cerdo-para-fritada',xl:['P18'],fam:'corte',vars:xv('P18')},
+ {id:'17',img:'p17',extra:1,slug:'pack-panaderia-manteca-20-kg',xl:['P19'],fam:'manteca',vars:xv('P19')}
 ];
 const SEGN=s=>/B2B/.test(s||'')&&/B2C/.test(s||'')?'Hogar y negocios (B2C y B2B)':/B2B/.test(s||'')?'Negocios (B2B)':'Hogar (B2C)';
 P.forEach(p=>{
